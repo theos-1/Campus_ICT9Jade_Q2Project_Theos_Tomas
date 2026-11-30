@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+}
+
+.obmc-blue {
+  color: #0f4c81;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  background-color: transparent;
+  border: none;
+}
+
+.program-img { 
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.creator-img {
+  width: 130px;
+  height: 130px;
+}
+
+#main-nav {
+  background-color: #ffffff;
+  border-bottom: 3px solid #0f4c81;
+}
+
+#footer-area {
+  background-color: #f8f9fa;
+  border-top: 2px solid #dddddd;
+}
